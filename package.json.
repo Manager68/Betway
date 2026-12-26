@@ -1,13 +1,8 @@
-
 {
-  "name": "Betway",
+  "name": "betting-hub",
   "version": "1.0.0",
-  "description": "Betway website",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "^4.21.2"
-  }
+  "private": true,
+  "description": "Betting Hub enquiry website with Telegram notification backend",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
 }
