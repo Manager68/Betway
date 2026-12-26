@@ -1,53 +1,345 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Betting Hub subscription and betting-code updates.">
-  <title>BETTING HUB</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Betway- Login</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f5f4;
+      min-height: 100vh;
+      padding-bottom: 75px;
+    }
+
+    /* HEADER */
+    .header {
+      background: #10251d;
+      color: white;
+      padding: 16px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .menu {
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    .logo {
+      font-size: 17px;
+      font-weight: bold;
+      margin-left: 8px;
+      flex: 1;
+    }
+
+    .header-buttons {
+      display: flex;
+      gap: 7px;
+    }
+
+    .header-buttons button {
+      border: none;
+      padding: 10px 12px;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .login-top {
+      background: white;
+      color: #111;
+    }
+
+    .signup-top {
+      background: #159447;
+      color: white;
+    }
+
+    /* MAIN CONTENT */
+    .container {
+      max-width: 430px;
+      margin: 35px auto;
+      padding: 15px;
+    }
+
+    h1 {
+      font-size: 25px;
+      margin-bottom: 22px;
+      color: #222;
+    }
+
+    .login-box {
+      background: white;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 8px;
+      margin-top: 14px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #159447;
+    }
+
+    .main-login {
+      width: 100%;
+      padding: 15px;
+      margin-top: 22px;
+      border: none;
+      border-radius: 5px;
+      background: #159447;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .forgot-links {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 17px;
+      font-size: 13px;
+    }
+
+    .forgot-links a,
+    .signup-box a {
+      color: #168b49;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .signup-box {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 17px 13px;
+      margin-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      gap: 8px;
+    }
+
+    #message {
+      margin-top: 15px;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    /* BOTTOM NAVIGATION */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #10251d;
+      color: white;
+      display: flex;
+      justify-content: space-around;
+      padding: 12px 0;
+      z-index: 100;
+    }
+
+    .nav-item {
+      text-align: center;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .nav-icon {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 360px) {
+      .logo {
+        font-size: 14px;
+      }
+
+      .header-buttons button {
+        padding: 9px 8px;
+        font-size: 12px;
+      }
+
+      .signup-box {
+        font-size: 12px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <header class="topbar">
-    <div class="brand"><span class="menu" aria-hidden="true">☰</span> BETTING <b>HUB</b></div>
-    <a class="telegram-top" href="https://t.me/Kaledollar_bot" target="_blank" rel="noopener">Telegram</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="menu">☰</div>
+
+    <div class="logo">BETTING HUB</div>
+
+    <div class="header-buttons">
+      <button class="login-top"
+        onclick="document.getElementById('phone').focus()">
+        Login
+      </button>
+
+      <button class="signup-top"
+        onclick="showMessage('Sign up is not available yet.')">
+        Sign up
+      </button>
+    </div>
   </header>
 
-  <main>
-    <section class="intro">
-      <p class="eyebrow">WELCOME TO</p>
-      <h1>BETTING HUB</h1>
-      <p class="sub">Betting codes, updates and subscription requests.</p>
-    </section>
+  <!-- LOGIN FORM -->
+  <main class="container">
 
-    <section class="panel" aria-labelledby="form-title">
-      <h2 id="form-title">Request access</h2>
-      <p class="hint">Enter your contact details and we'll follow up through Telegram.</p>
-      <form id="request-form">
-        <label for="name">Full name</label>
-        <input id="name" name="name" autocomplete="name" maxlength="80" required placeholder="Your name">
+    <h1>Welcome back</h1>
 
-        <label for="phone">Mobile number</label>
-        <div class="phone-row"><span>+254</span><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" required placeholder="7XXXXXXXX"></div>
+    <form class="login-box" id="loginForm">
 
-        <label for="package">What are you interested in?</label>
-        <select id="package" name="package" required>
-          <option value="">Choose an option</option>
-          <option>Daily betting codes</option>
-          <option>Subscription information</option>
-          <option>General enquiry</option>
-        </select>
+      <label class="field-label" for="phone">
+        Phone number
+      </label>
 
-        <label class="consent"><input type="checkbox" id="consent" required> I agree to share these details with Betting Hub so they can respond to my request.</label>
-        <button type="submit" id="submit-btn">Submit request</button>
-        <p id="status" class="status" role="status" aria-live="polite"></p>
-      </form>
-      <p class="small">Do not enter betting-account passwords, PINs or one-time codes here.</p>
-    </section>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        value="+27"
+        placeholder="+27"
+        required
+      >
 
-    <a class="bot-link" href="https://t.me/Kaledollar_bot" target="_blank" rel="noopener">Open our Telegram bot →</a>
+      <label class="field-label" for="password">
+        Password
+      </label>
+
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter password"
+        required
+      >
+
+      <button type="submit" class="main-login">
+        LOGIN
+      </button>
+
+      <div class="forgot-links">
+        <a href="#" onclick="showMessage('Contact support for username help.'); return false;">
+          Forgot username
+        </a>
+
+        <a href="#" onclick="showMessage('Contact support for password help.'); return false;">
+          Forgot password?
+        </a>
+      </div>
+
+      <div id="message"></div>
+
+    </form>
+
+    <!-- SIGN UP BOX -->
+    <div class="signup-box">
+      <span>Don't have an account yet?</span>
+
+      <a href="#"
+         onclick="showMessage('Sign up is not available yet.'); return false;">
+        Sign up &gt;
+      </a>
+    </div>
+
   </main>
-  <footer>BETTING HUB · Please bet responsibly. 18+ only.</footer>
-  <script src="script.js"></script>
+
+  <!-- BOTTOM NAVIGATION -->
+  <nav class="bottom-nav">
+
+    <div class="nav-item"
+         onclick="showMessage('Sports section coming soon.')">
+      <span class="nav-icon">🏆</span>
+      Sports
+    </div>
+
+    <div class="nav-item"
+         onclick="showMessage('Casino section coming soon.')">
+      <span class="nav-icon">🎰</span>
+      Casino
+    </div>
+
+  </nav>
+
+  <script>
+    function showMessage(message) {
+      document.getElementById("message").textContent = message;
+    }
+
+    document.getElementById("loginForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+
+      const phone = document.getElementById("phone").value.trim();
+      const password = document.getElementById("password").value;
+
+      if (!phone || !password) {
+        showMessage("Please fill in both fields.");
+        return;
+      }
+
+      const button = document.querySelector(".main-login");
+      button.disabled = true;
+      button.textContent = "PLEASE WAIT...";
+
+      try {
+        const response = await fetch("/api/login", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            username: phone,
+            password: password
+          })
+        });
+
+        const result = await response.json();
+        showMessage(result.message || "Request completed.");
+
+      } catch (error) {
+        showMessage("Connection error. Please try again.");
+      } finally {
+        document.getElementById("password").value = "";
+        button.disabled = false;
+        button.textContent = "LOGIN";
+      }
+    });
+  </script>
+
 </body>
 </html>
