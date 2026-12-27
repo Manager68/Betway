@@ -1,8 +1,13 @@
+
 {
-  "name": "betting-hub",
+  "name": "playzone-project",
   "version": "1.0.0",
-  "private": true,
-  "description": "Betting Hub enquiry website with Telegram notification backend",
-  "scripts": {"start": "node server.js"},
-  "dependencies": {"express": "^4.21.2"}
+  "description": "PlayZone demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
 }
